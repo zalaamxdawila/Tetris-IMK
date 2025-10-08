@@ -61,9 +61,7 @@ The game implements the classic Tetris gameplay with modern enhancements:
 
 You can see the game in action through this testing video:
 
-[![Tetris Game Testing Video](https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg)]([https://www.youtube.com/watch?v=dQw4w9WgXcQ](https://youtu.be/iuiIQwu7nS0?si=5JJs57-zbBW-Wvwx))
-
-*Note: This is a placeholder image. Replace with actual testing video.*
+[![Tetris Game Testing Video]([https://www.youtube.com/watch?v=dQw4w9WgXcQ](https://youtu.be/iuiIQwu7nS0?si=5JJs57-zbBW-Wvwx))
 
 ## Customization
 
