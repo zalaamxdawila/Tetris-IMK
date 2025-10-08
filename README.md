@@ -57,6 +57,14 @@ The game implements the classic Tetris gameplay with modern enhancements:
 5. The game speeds up as the player advances through levels
 6. Game ends when new pieces can't enter the playfield
 
+## Testing
+
+You can see the game in action through this testing video:
+
+[![Tetris Game Testing Video](https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+
+*Note: This is a placeholder image. Replace with actual testing video.*
+
 ## Customization
 
 To modify the game, simply edit the appropriate file:
