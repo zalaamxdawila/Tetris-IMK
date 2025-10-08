@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Enhanced Tetris Game</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1 class="game-title">TETRIS</h1>
+        </div>
+
+        <div class="stats-container">
+            <div class="stat-box">
+                <div class="stat-label">SCORE</div>
+                <div id="score" class="stat-value">0</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">LEVEL</div>
+                <div id="level" class="stat-value">1</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">LINES</div>
+                <div id="lines" class="stat-value">0</div>
+            </div>
+        </div>
+
+        <canvas width="320" height="640" id="game"></canvas>
+
+        <div class="next-piece-container">
+            <div class="next-piece-title">NEXT</div>
+            <canvas width="120" height="120" id="next-piece"></canvas>
+        </div>
+
+        <div class="controls">
+            <button class="control-btn" id="start-btn">START</button>
+            <button class="control-btn" id="pause-btn">PAUSE</button>
+            <button class="control-btn" id="reset-btn">RESET</button>
+        </div>
+
+        <div id="level-up" class="level-up">LEVEL UP!</div>
+        <div id="combo-text" class="combo-text">COMBO!</div>
+        <div class="line-clear-animation" id="clear-animation"></div>
+
+        <div id="game-over" class="game-over">
+            <div class="game-over-content">
+                <h2 class="game-over-title">GAME OVER</h2>
+                <div class="final-score">Score: <span id="final-score">0</span></div>
+                <div class="final-score">Lines: <span id="final-lines">0</span></div>
+                <button class="control-btn" id="restart-btn" style="margin-top: 20px;">PLAY AGAIN</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

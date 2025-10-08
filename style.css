@@ -1,0 +1,193 @@
+html,
+body {
+    height: 100%;
+    margin: 0;
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    overflow: hidden;
+}
+
+.game-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.game-header {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.game-title {
+    font-size: 2.5rem;
+    margin: 0;
+    text-shadow: 0 0 10px #00eeff, 0 0 20px #008cff;
+    color: #fff;
+    letter-spacing: 3px;
+    font-weight: bold;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    0% { text-shadow: 0 0 5px #fff, 0 0 10px #00eeff, 0 0 15px #008cff; }
+    100% { text-shadow: 0 0 10px #fff, 0 0 20px #00eeff, 0 0 30px #008cff; }
+}
+
+.stats-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 400px;
+    margin-bottom: 10px;
+}
+
+.stat-box {
+    background: rgba(0, 0, 0, 0.5);
+    border: 2px solid #00eeff;
+    border-radius: 10px;
+    padding: 10px 15px;
+    text-align: center;
+    min-width: 100px;
+    box-shadow: 0 0 15px rgba(0, 238, 255, 0.5);
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: #aaa;
+    margin-bottom: 5px;
+}
+
+.stat-value {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #00eeff;
+}
+
+canvas {
+    border: 3px solid #00eeff;
+    border-radius: 5px;
+    box-shadow: 0 0 30px rgba(0, 238, 255, 0.7);
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.control-btn {
+    background: rgba(0, 100, 200, 0.7);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s;
+}
+
+.control-btn:hover {
+    background: rgba(0, 150, 255, 0.9);
+    transform: scale(1.05);
+}
+
+.next-piece-container {
+    background: rgba(0, 0, 0, 0.7);
+    border: 2px solid #00eeff;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 10px;
+    box-shadow: 0 0 15px rgba(0, 238, 255, 0.5);
+}
+
+.next-piece-title {
+    text-align: center;
+    margin-bottom: 5px;
+    color: #00eeff;
+}
+
+.game-over {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    display: none;
+}
+
+.game-over-content {
+    text-align: center;
+    background: rgba(26, 26, 46, 0.95);
+    padding: 30px;
+    border-radius: 15px;
+    border: 3px solid #ff4d4d;
+    box-shadow: 0 0 40px rgba(255, 77, 77, 0.7);
+}
+
+.game-over-title {
+    font-size: 2.5rem;
+    color: #ff4d4d;
+    margin: 0 0 20px 0;
+    text-shadow: 0 0 10px rgba(255, 77, 77, 0.8);
+}
+
+.final-score {
+    font-size: 1.8rem;
+    margin: 15px 0;
+    color: #00eeff;
+}
+
+.line-clear-animation {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    opacity: 0;
+    background: linear-gradient(transparent, rgba(0, 255, 0, 0.3), transparent);
+    z-index: 5;
+    transition: opacity 0.3s;
+}
+
+.level-up {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    font-size: 3rem;
+    color: #ffcc00;
+    font-weight: bold;
+    text-shadow: 0 0 10px rgba(255, 204, 0, 0.8);
+    pointer-events: none;
+    z-index: 6;
+    transition: transform 0.5s ease-out, opacity 0.5s ease-out;
+}
+
+.combo-text {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    font-size: 2rem;
+    color: #ff66cc;
+    font-weight: bold;
+    text-shadow: 0 0 10px rgba(255, 102, 204, 0.8);
+    pointer-events: none;
+    z-index: 6;
+    transition: transform 1s ease-out, opacity 1s ease-out;
+}
